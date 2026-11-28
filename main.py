@@ -10,7 +10,7 @@ LABELS = {0: "Negative", 1: "Neutral", 2: "Positive"}
 
 # Use the local model folder if it exists, otherwise download from Hugging Face Hub.
 LOCAL_DIR = "./roman-urdu-sentiment"
-HF_REPO = os.getenv("HF_MODEL_REPO", "YOUR_HF_USERNAME/roman-urdu-sentiment")
+HF_REPO = os.getenv("HF_MODEL_REPO", "numanmkd4/roman-urdu-sentiment")
 SOURCE = LOCAL_DIR if os.path.isdir(LOCAL_DIR) else HF_REPO
 
 # Load once at startup, not on every request.

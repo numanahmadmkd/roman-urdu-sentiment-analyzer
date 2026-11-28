@@ -22,7 +22,7 @@ Built as the Week 10 Day 2 project of the **AKTI Peshawar × Huawei HCCDA-AI × 
 
 ## Links
 
-- **Model:** [YOUR_HF_USERNAME/roman-urdu-sentiment](https://huggingface.co/YOUR_HF_USERNAME/roman-urdu-sentiment)
+- **Model:** [numanmkd4/roman-urdu-sentiment](https://huggingface.co/numanmkd4/roman-urdu-sentiment)
 - **Dataset:** [Aimlab/Sentiment-Analysis-Roman-Urdu](https://huggingface.co/datasets/Aimlab/Sentiment-Analysis-Roman-Urdu) (17,899 rows, 17,898 after dropping one blank label)
 - **Base model:** [distilbert-base-multilingual-cased](https://huggingface.co/distilbert-base-multilingual-cased)
 
@@ -89,7 +89,7 @@ The full notebook is in [`notebook.ipynb`](notebook.ipynb).
 
 1. Clone the repo
    ```bash
-   git clone https://github.com/YOUR_GITHUB_USERNAME/roman-urdu-sentiment-analyzer.git
+   git clone https://github.com/numanahmadmkd/roman-urdu-sentiment-analyzer.git
    cd roman-urdu-sentiment-analyzer
    ```
 2. Install packages
@@ -105,6 +105,14 @@ The full notebook is in [`notebook.ipynb`](notebook.ipynb).
 
 > Open the page through the server. Opening `index.html` directly will not work, because the page calls `/predict` on the same server.
 
+### Run with Docker (optional)
+
+```bash
+docker build -t jazbaat .
+docker run -p 7860:7860 jazbaat
+```
+Then open http://127.0.0.1:7860. The model is downloaded from Hugging Face on startup.
+
 ## Project structure
 
 ```
@@ -114,6 +122,7 @@ roman-urdu-sentiment-analyzer/
 │   └── index.html       # Jazbaat web interface
 ├── notebook.ipynb       # Kaggle training notebook
 ├── upload_model.py      # uploads the trained model to Hugging Face Hub
+├── Dockerfile           # optional: run the app in a container
 ├── MODEL_CARD.md        # model card shown on the Hugging Face page
 ├── screenshots/         # images used in this README
 ├── requirements.txt
