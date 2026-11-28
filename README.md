@@ -4,7 +4,7 @@ Jazbaat (جذبات, "feelings") is a web app that reads a comment written in **
 
 Pakistanis write on social media in Roman Urdu every day, but almost no tool understands it. A shop, a drama channel or a news page that gets thousands of Roman Urdu comments has no easy way to know if people are happy or angry. Jazbaat fills that gap.
 
-Built as the Week 10 Day 2 project of the **AKTI Peshawar × Huawei HCCDA-AI × NAVTTC** program.
+Built as the Week 10  project of the **AKTI Peshawar × Huawei HCCDA-AI × NAVTTC** program.
 
 ## Results
 
@@ -147,4 +147,4 @@ Code is released under the [MIT License](LICENSE). The model is a fine-tune of a
 ## Author
 
 **Numan Ahmad**, BS Computer Science, University of Malakand.
-Instructor: Aimal Khan, Arfa Karim Technology Incubator (AKTI Peshawar).
+
