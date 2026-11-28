@@ -1,0 +1,14 @@
+# Trained model (too large for GitHub, hosted on Hugging Face Hub)
+roman-urdu-sentiment/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
